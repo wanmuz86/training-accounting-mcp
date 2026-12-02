@@ -1,0 +1,101 @@
+﻿record_id,invoice_number,invoice_date,supplier,description,subtotal,tax,total,currency,category_code,approved_category,approval_status,classification_reason
+HIST-001,H-0001,2026-01-01,TNB,Electricity bill,250,0,250,MYR,UTL,Utilities,Approved,Approved service classification: Utilities
+HIST-002,H-0002,2026-01-02,Claude,Monthly AI subscription,200,0,200,MYR,SUB,Software Subscription,Approved,Approved service classification: Software Subscription
+HIST-003,H-0003,2026-01-03,AWS,Cloud hosting services,8000,0,8000,MYR,TEC,Technology & Infrastructure,Approved,Approved service classification: Technology & Infrastructure
+HIST-004,H-0004,2026-01-04,Iverson,Employee training,1000,0,1000,MYR,TRN,Training & Development,Approved,Approved service classification: Training & Development
+HIST-005,H-0005,2026-01-05,Telekom Malaysia,Internet services,100,0,100,MYR,UTL,Utilities,Approved,Approved service classification: Utilities
+HIST-006,H-0006,2026-01-06,Syabas,Water charges,80,0,80,MYR,UTL,Utilities,Approved,Approved service classification: Utilities
+HIST-007,H-0007,2026-01-07,Wan Muzaffar,Consultancy services,1000,0,1000,MYR,CNS,Consultancy,Approved,Approved service classification: Consultancy
+HIST-008,H-0008,2026-01-08,Google Cloud,Cloud infrastructure,3500,0,3500,MYR,TEC,Technology & Infrastructure,Approved,Approved service classification: Technology & Infrastructure
+HIST-009,H-0009,2026-01-09,Microsoft,Microsoft 365 licences,2400,0,2400,MYR,SUB,Software Subscription,Approved,Approved service classification: Software Subscription
+HIST-010,H-0010,2026-01-10,AWS,Cloud certification training,2000,0,2000,MYR,TRN,Training & Development,Approved,Approved service classification: Training & Development
+HIST-011,H-0011,2026-01-11,Microsoft,Technical advisory services,5000,0,5000,MYR,CNS,Consultancy,Approved,Approved service classification: Consultancy
+HIST-012,H-0012,2026-01-12,OpenAI,ChatGPT subscription,500,0,500,MYR,SUB,Software Subscription,Approved,Approved service classification: Software Subscription
+HIST-013,H-0013,2026-01-13,Office Basics,Office stationery,180,0,180,MYR,ADM,Administration,Approved,Approved service classification: Administration
+HIST-014,H-0014,2026-01-14,Talent Bridge,Recruitment services,1200,0,1200,MYR,HRM,Human Resources,Approved,Approved service classification: Human Resources
+HIST-015,H-0015,2026-01-15,Creative Studio,Digital advertising campaign,1500,0,1500,MYR,MKT,Marketing,Approved,Approved service classification: Marketing
+HIST-016,H-0016,2026-01-16,City Transit,Business transport,200,0,200,MYR,TRV,Travel & Transportation,Approved,Approved service classification: Travel & Transportation
+HIST-017,H-0017,2026-01-17,Iverson,Employee training,625.01,0,625.01,MYR,TRN,Training & Development,Approved,Approved service classification: Training & Development
+HIST-018,H-0018,2026-02-01,Microsoft,Microsoft 365 licences,2027.74,0,2027.74,MYR,SUB,Software Subscription,Approved,Approved service classification: Software Subscription
+HIST-019,H-0019,2026-02-02,Telekom Malaysia,Internet services,133.65,0,133.65,MYR,UTL,Utilities,Approved,Approved service classification: Utilities
+HIST-020,H-0020,2026-02-03,AWS,Cloud hosting services,9523.94,0,9523.94,MYR,TEC,Technology & Infrastructure,Approved,Approved service classification: Technology & Infrastructure
+HIST-021,H-0021,2026-02-04,Claude,Monthly AI subscription,125.96,0,125.96,MYR,SUB,Software Subscription,Approved,Approved service classification: Software Subscription
+HIST-022,H-0022,2026-02-05,Wan Muzaffar,Consultancy services,832.66,0,832.66,MYR,CNS,Consultancy,Approved,Approved service classification: Consultancy
+HIST-023,H-0023,2026-02-06,TNB,Electricity bill,290.31,0,290.31,MYR,UTL,Utilities,Approved,Approved service classification: Utilities
+HIST-024,H-0024,2026-02-07,Talent Bridge,Recruitment services,984.53,0,984.53,MYR,HRM,Human Resources,Approved,Approved service classification: Human Resources
+HIST-025,H-0025,2026-02-08,Microsoft,Microsoft 365 licences,3382.63,0,3382.63,MYR,SUB,Software Subscription,Approved,Approved service classification: Software Subscription
+HIST-026,H-0026,2026-02-09,TNB,Electricity bill,339.7,0,339.7,MYR,UTL,Utilities,Approved,Approved service classification: Utilities
+HIST-027,H-0027,2026-02-10,Syabas,Water charges,103.85,0,103.85,MYR,UTL,Utilities,Approved,Approved service classification: Utilities
+HIST-028,H-0028,2026-02-11,Microsoft,Technical advisory services,4389.36,0,4389.36,MYR,CNS,Consultancy,Approved,Approved service classification: Consultancy
+HIST-029,H-0029,2026-02-12,Wan Muzaffar,Consultancy services,1557.21,0,1557.21,MYR,CNS,Consultancy,Approved,Approved service classification: Consultancy
+HIST-030,H-0030,2026-02-13,Microsoft,Technical advisory services,3511.05,0,3511.05,MYR,CNS,Consultancy,Approved,Approved service classification: Consultancy
+HIST-031,H-0031,2026-02-14,Office Basics,Office stationery,125.41,0,125.41,MYR,ADM,Administration,Approved,Approved service classification: Administration
+HIST-032,H-0032,2026-02-15,OpenAI,ChatGPT subscription,601.86,0,601.86,MYR,SUB,Software Subscription,Approved,Approved service classification: Software Subscription
+HIST-033,H-0033,2026-02-16,Claude,Monthly AI subscription,265.95,0,265.95,MYR,SUB,Software Subscription,Approved,Approved service classification: Software Subscription
+HIST-034,H-0034,2026-02-17,Iverson,Employee training,1573.12,0,1573.12,MYR,TRN,Training & Development,Approved,Approved service classification: Training & Development
+HIST-035,H-0035,2026-03-01,Office Basics,Office stationery,122.18,0,122.18,MYR,ADM,Administration,Approved,Approved service classification: Administration
+HIST-036,H-0036,2026-03-02,AWS,Cloud certification training,2858.81,0,2858.81,MYR,TRN,Training & Development,Approved,Approved service classification: Training & Development
+HIST-037,H-0037,2026-03-03,OpenAI,ChatGPT subscription,588.68,0,588.68,MYR,SUB,Software Subscription,Approved,Approved service classification: Software Subscription
+HIST-038,H-0038,2026-03-04,AWS,Cloud hosting services,5166.6,0,5166.6,MYR,TEC,Technology & Infrastructure,Approved,Approved service classification: Technology & Infrastructure
+HIST-039,H-0039,2026-03-05,Google Cloud,Cloud infrastructure,4805.74,0,4805.74,MYR,TEC,Technology & Infrastructure,Approved,Approved service classification: Technology & Infrastructure
+HIST-040,H-0040,2026-03-06,AWS,Cloud hosting services,11642.54,0,11642.54,MYR,TEC,Technology & Infrastructure,Approved,Approved service classification: Technology & Infrastructure
+HIST-041,H-0041,2026-03-07,Iverson,Employee training,980.13,0,980.13,MYR,TRN,Training & Development,Approved,Approved service classification: Training & Development
+HIST-042,H-0042,2026-03-08,Creative Studio,Digital advertising campaign,1853.53,0,1853.53,MYR,MKT,Marketing,Approved,Approved service classification: Marketing
+HIST-043,H-0043,2026-03-09,OpenAI,ChatGPT subscription,381.33,0,381.33,MYR,SUB,Software Subscription,Approved,Approved service classification: Software Subscription
+HIST-044,H-0044,2026-03-10,OpenAI,ChatGPT subscription,404.75,0,404.75,MYR,SUB,Software Subscription,Approved,Approved service classification: Software Subscription
+HIST-045,H-0045,2026-03-11,Microsoft,Microsoft 365 licences,3124.37,0,3124.37,MYR,SUB,Software Subscription,Approved,Approved service classification: Software Subscription
+HIST-046,H-0046,2026-03-12,AWS,Cloud hosting services,9673.05,0,9673.05,MYR,TEC,Technology & Infrastructure,Approved,Approved service classification: Technology & Infrastructure
+HIST-047,H-0047,2026-03-13,Syabas,Water charges,90.73,0,90.73,MYR,UTL,Utilities,Approved,Approved service classification: Utilities
+HIST-048,H-0048,2026-03-14,Google Cloud,Cloud infrastructure,2671.91,0,2671.91,MYR,TEC,Technology & Infrastructure,Approved,Approved service classification: Technology & Infrastructure
+HIST-049,H-0049,2026-03-15,Office Basics,Office stationery,156.59,0,156.59,MYR,ADM,Administration,Approved,Approved service classification: Administration
+HIST-050,H-0050,2026-03-16,Google Cloud,Cloud infrastructure,4496.15,0,4496.15,MYR,TEC,Technology & Infrastructure,Approved,Approved service classification: Technology & Infrastructure
+HIST-051,H-0051,2026-03-17,Claude,Monthly AI subscription,165.81,0,165.81,MYR,SUB,Software Subscription,Approved,Approved service classification: Software Subscription
+HIST-052,H-0052,2026-04-01,Claude,Monthly AI subscription,281.01,0,281.01,MYR,SUB,Software Subscription,Approved,Approved service classification: Software Subscription
+HIST-053,H-0053,2026-04-02,Office Basics,Office stationery,156.19,0,156.19,MYR,ADM,Administration,Approved,Approved service classification: Administration
+HIST-054,H-0054,2026-04-03,Wan Muzaffar,Consultancy services,1513.14,0,1513.14,MYR,CNS,Consultancy,Approved,Approved service classification: Consultancy
+HIST-055,H-0055,2026-04-04,Microsoft,Technical advisory services,4063.13,0,4063.13,MYR,CNS,Consultancy,Approved,Approved service classification: Consultancy
+HIST-056,H-0056,2026-04-05,City Transit,Business transport,199.13,0,199.13,MYR,TRV,Travel & Transportation,Approved,Approved service classification: Travel & Transportation
+HIST-057,H-0057,2026-04-06,Creative Studio,Digital advertising campaign,1114.31,0,1114.31,MYR,MKT,Marketing,Approved,Approved service classification: Marketing
+HIST-058,H-0058,2026-04-07,Telekom Malaysia,Internet services,84.66,0,84.66,MYR,UTL,Utilities,Approved,Approved service classification: Utilities
+HIST-059,H-0059,2026-04-08,Microsoft,Microsoft 365 licences,3232.83,0,3232.83,MYR,SUB,Software Subscription,Approved,Approved service classification: Software Subscription
+HIST-060,H-0060,2026-04-09,Talent Bridge,Recruitment services,1797.39,0,1797.39,MYR,HRM,Human Resources,Approved,Approved service classification: Human Resources
+HIST-061,H-0061,2026-04-10,Office Basics,Office stationery,173.16,0,173.16,MYR,ADM,Administration,Approved,Approved service classification: Administration
+HIST-062,H-0062,2026-04-11,Telekom Malaysia,Internet services,110.95,0,110.95,MYR,UTL,Utilities,Approved,Approved service classification: Utilities
+HIST-063,H-0063,2026-04-12,AWS,Cloud hosting services,10846.26,0,10846.26,MYR,TEC,Technology & Infrastructure,Approved,Approved service classification: Technology & Infrastructure
+HIST-064,H-0064,2026-04-13,Iverson,Employee training,752.84,0,752.84,MYR,TRN,Training & Development,Approved,Approved service classification: Training & Development
+HIST-065,H-0065,2026-04-14,Syabas,Water charges,111.37,0,111.37,MYR,UTL,Utilities,Approved,Approved service classification: Utilities
+HIST-066,H-0066,2026-04-15,Talent Bridge,Recruitment services,1435.69,0,1435.69,MYR,HRM,Human Resources,Approved,Approved service classification: Human Resources
+HIST-067,H-0067,2026-04-16,Office Basics,Office stationery,176.69,0,176.69,MYR,ADM,Administration,Approved,Approved service classification: Administration
+HIST-068,H-0068,2026-04-17,Creative Studio,Digital advertising campaign,1693.67,0,1693.67,MYR,MKT,Marketing,Approved,Approved service classification: Marketing
+HIST-069,H-0069,2026-05-01,TNB,Electricity bill,320.07,0,320.07,MYR,UTL,Utilities,Approved,Approved service classification: Utilities
+HIST-070,H-0070,2026-05-02,Iverson,Employee training,1281.71,0,1281.71,MYR,TRN,Training & Development,Approved,Approved service classification: Training & Development
+HIST-071,H-0071,2026-05-03,Microsoft,Microsoft 365 licences,3284.64,0,3284.64,MYR,SUB,Software Subscription,Approved,Approved service classification: Software Subscription
+HIST-072,H-0072,2026-05-04,Microsoft,Technical advisory services,3557.76,0,3557.76,MYR,CNS,Consultancy,Approved,Approved service classification: Consultancy
+HIST-073,H-0073,2026-05-05,Talent Bridge,Recruitment services,909.79,0,909.79,MYR,HRM,Human Resources,Approved,Approved service classification: Human Resources
+HIST-074,H-0074,2026-05-06,TNB,Electricity bill,388.45,0,388.45,MYR,UTL,Utilities,Approved,Approved service classification: Utilities
+HIST-075,H-0075,2026-05-07,Microsoft,Microsoft 365 licences,3772.53,0,3772.53,MYR,SUB,Software Subscription,Approved,Approved service classification: Software Subscription
+HIST-076,H-0076,2026-05-08,Syabas,Water charges,88.61,0,88.61,MYR,UTL,Utilities,Approved,Approved service classification: Utilities
+HIST-077,H-0077,2026-05-09,Iverson,Employee training,1470.52,0,1470.52,MYR,TRN,Training & Development,Approved,Approved service classification: Training & Development
+HIST-078,H-0078,2026-05-10,AWS,Cloud certification training,2883.34,0,2883.34,MYR,TRN,Training & Development,Approved,Approved service classification: Training & Development
+HIST-079,H-0079,2026-05-11,Wan Muzaffar,Consultancy services,752.84,0,752.84,MYR,CNS,Consultancy,Approved,Approved service classification: Consultancy
+HIST-080,H-0080,2026-05-12,Syabas,Water charges,91.15,0,91.15,MYR,UTL,Utilities,Approved,Approved service classification: Utilities
+HIST-081,H-0081,2026-05-13,TNB,Electricity bill,299.74,0,299.74,MYR,UTL,Utilities,Approved,Approved service classification: Utilities
+HIST-082,H-0082,2026-05-14,City Transit,Business transport,123.9,0,123.9,MYR,TRV,Travel & Transportation,Approved,Approved service classification: Travel & Transportation
+HIST-083,H-0083,2026-05-15,OpenAI,ChatGPT subscription,739.36,0,739.36,MYR,SUB,Software Subscription,Approved,Approved service classification: Software Subscription
+HIST-084,H-0084,2026-05-16,AWS,Cloud certification training,1678.9,0,1678.9,MYR,TRN,Training & Development,Approved,Approved service classification: Training & Development
+HIST-085,H-0085,2026-05-17,Google Cloud,Cloud infrastructure,5173.03,0,5173.03,MYR,TEC,Technology & Infrastructure,Approved,Approved service classification: Technology & Infrastructure
+HIST-086,H-0086,2026-06-01,AWS,Cloud hosting services,5485.23,0,5485.23,MYR,TEC,Technology & Infrastructure,Approved,Approved service classification: Technology & Infrastructure
+HIST-087,H-0087,2026-06-02,City Transit,Business transport,283.2,0,283.2,MYR,TRV,Travel & Transportation,Approved,Approved service classification: Travel & Transportation
+HIST-088,H-0088,2026-06-03,Telekom Malaysia,Internet services,72.84,0,72.84,MYR,UTL,Utilities,Approved,Approved service classification: Utilities
+HIST-089,H-0089,2026-06-04,City Transit,Business transport,309.37,0,309.37,MYR,TRV,Travel & Transportation,Approved,Approved service classification: Travel & Transportation
+HIST-090,H-0090,2026-06-05,Syabas,Water charges,69.2,0,69.2,MYR,UTL,Utilities,Approved,Approved service classification: Utilities
+HIST-091,H-0091,2026-06-06,Talent Bridge,Recruitment services,1877.24,0,1877.24,MYR,HRM,Human Resources,Approved,Approved service classification: Human Resources
+HIST-092,H-0092,2026-06-07,Wan Muzaffar,Consultancy services,1312.95,0,1312.95,MYR,CNS,Consultancy,Approved,Approved service classification: Consultancy
+HIST-093,H-0093,2026-06-08,Office Basics,Office stationery,287.13,0,287.13,MYR,ADM,Administration,Approved,Approved service classification: Administration
+HIST-094,H-0094,2026-06-09,OpenAI,ChatGPT subscription,519.05,0,519.05,MYR,SUB,Software Subscription,Approved,Approved service classification: Software Subscription
+HIST-095,H-0095,2026-06-10,Creative Studio,Digital advertising campaign,1081.51,0,1081.51,MYR,MKT,Marketing,Approved,Approved service classification: Marketing
+HIST-096,H-0096,2026-06-11,Google Cloud,Cloud infrastructure,2324.09,0,2324.09,MYR,TEC,Technology & Infrastructure,Approved,Approved service classification: Technology & Infrastructure
+HIST-097,H-0097,2026-06-12,TNB,Electricity bill,297.08,0,297.08,MYR,UTL,Utilities,Approved,Approved service classification: Utilities
+HIST-098,H-0098,2026-06-13,Google Cloud,Cloud infrastructure,4159.54,0,4159.54,MYR,TEC,Technology & Infrastructure,Approved,Approved service classification: Technology & Infrastructure
+HIST-099,H-0099,2026-06-14,TNB,Electricity bill,167.75,0,167.75,MYR,UTL,Utilities,Approved,Approved service classification: Utilities
+HIST-100,H-0100,2026-06-15,Claude,Monthly AI subscription,165.79,0,165.79,MYR,SUB,Software Subscription,Approved,Approved service classification: Software Subscription

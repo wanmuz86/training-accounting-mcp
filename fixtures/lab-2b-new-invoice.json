@@ -1,0 +1,10 @@
+{
+  "_note": "Synthetic Lab 2B / Batch C input invoice. Deliberately NOT in the existing invoice register and NOT in supplier master.",
+  "supplier": "Nusantara Digital Solutions",
+  "invoice_number": "NDS-2026-001",
+  "description": "Cloud infrastructure monitoring",
+  "amount": 4500,
+  "currency": "MYR",
+  "expected_before_insert": "No HIST-201 returned; classify from policy scope (TEC), supplier NOT_FOUND",
+  "expected_after_insert": "search_historical_invoices returns HIST-201 (TEC); duplicate check still CLEAR only if supplier resolves - supplier master unchanged so NOT_CHECKED"
+}

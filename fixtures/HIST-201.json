@@ -1,0 +1,11 @@
+{
+  "historical_record_id": "HIST-201",
+  "supplier_name": "Nusantara Digital Solutions",
+  "invoice_number": "NDS-HIST-001",
+  "description": "Cloud infrastructure monitoring",
+  "amount": 4500,
+  "currency": "MYR",
+  "category_code": "TEC",
+  "approval_status": "Approved",
+  "data_source": "Trainer Dynamic Retrieval Exercise"
+}

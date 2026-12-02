@@ -1,0 +1,10 @@
+po_number,supplier_code,description,amount,currency,issue_date,status
+PO-2026-001,SUP-003,Annual cloud hosting commitment,96000.00,MYR,2026-01-05,Open
+PO-2026-002,SUP-009,Microsoft 365 licence renewal,28800.00,MYR,2026-01-10,Closed
+PO-2026-003,SUP-004,Employee training programme,12000.00,MYR,2026-02-01,Partially Received
+PO-2026-004,SUP-015,Process advisory engagement,15000.00,MYR,2026-02-14,Pending Approval
+PO-2026-005,SUP-013,Digital advertising campaign Q2,6000.00,MYR,2026-03-01,Cancelled
+PO-2026-006,SUP-008,Cloud infrastructure services,42000.00,MYR,2026-03-15,Open
+PO-2026-007,SUP-011,Office stationery supply,2500.00,MYR,2026-04-01,Closed
+PO-2026-008,SUP-012,Recruitment services retainer,7200.00,MYR,2026-04-10,Open
+PO-2026-009,SUP-003,Cloud certification training vouchers,5000.00,MYR,2026-04-12,Pending Approval

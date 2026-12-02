@@ -1,0 +1,22 @@
+accounting_record_id,supplier_code,invoice_number,invoice_date,description,amount,currency,category_code,record_status
+INV-001,SUP-001,TNB-2026-001,2026-01-31,Electricity bill January,1250.00,MYR,UTL,Recorded
+INV-002,SUP-001,TNB-2026-002,2026-02-28,Electricity bill February,1180.50,MYR,UTL,Recorded
+INV-003,SUP-003,AWS-2026-001,2026-01-15,Cloud hosting services,9200.00,MYR,TEC,Recorded
+INV-004,SUP-003,AWS-2026-002,2026-02-15,Cloud certification training,2500.00,MYR,TRN,Recorded
+INV-005,SUP-003,AWS-USD-2026-001,2026-03-01,Cloud hosting services,3000.00,USD,TEC,Recorded
+INV-006,SUP-009,MS-2026-001,2026-01-20,Microsoft 365 licences,2400.00,MYR,SUB,Recorded
+INV-007,SUP-009,MS-2026-002,2026-02-20,Technical advisory services,5000.00,MYR,CNS,Recorded
+INV-008,SUP-010,OAI-2026-001,2026-01-25,ChatGPT subscription,500.00,MYR,SUB,Recorded
+INV-009,SUP-002,CLD-2026-001,2026-02-01,Monthly AI subscription,200.00,MYR,SUB,Recorded
+INV-010,SUP-006,INV-1001,2026-01-31,Water charges,85.40,MYR,UTL,Recorded
+INV-011,SUP-005,INV-1001,2026-01-31,Internet services,110.00,MYR,UTL,Recorded
+INV-012,SUP-004,IVR-2026-001,2026-03-05,Employee training,1500.00,MYR,TRN,Recorded
+INV-013,SUP-004,IVR-2026-002,2026-03-20,Employee training,750.00,MYR,TRN,Cancelled
+INV-014,SUP-008,GCP-2026-001,2026-02-10,Cloud infrastructure,3600.00,MYR,TEC,Recorded
+INV-015,SUP-011,OB-2026-001,2026-03-12,Office stationery,210.30,MYR,ADM,Recorded
+INV-016,SUP-012,TB-2026-001,2026-03-18,Recruitment services,1300.00,MYR,HRM,Recorded
+INV-017,SUP-013,CS-2026-001,2026-04-02,Digital advertising campaign,1750.00,MYR,MKT,Draft
+INV-018,SUP-014,CT-2026-001,2026-04-08,Business transport,230.00,MYR,TRV,Recorded
+INV-019,SUP-001,TNB-2026-003,2026-03-31,Electricity bill March,1300.75,MYR,UTL,Cancelled
+INV-020,SUP-007,WM-2026-001,2026-04-15,Consultancy services,1000.00,MYR,CNS,Recorded
+INV-021,SUP-003,AWS-0042,2026-04-20,Cloud hosting services,4100.10,MYR,TEC,Recorded

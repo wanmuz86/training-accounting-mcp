@@ -1,0 +1,11 @@
+category_code,category_name,description,is_active,requires_manual_review
+UTL,Utilities,"Electricity, water, recurring internet/telephone service",true,false
+SUB,Software Subscription,"Recurring software licences, SaaS and AI subscriptions",true,false
+TEC,Technology & Infrastructure,"Cloud hosting, compute, storage, infrastructure monitoring and hardware",true,false
+TRN,Training & Development,"Courses, workshops and certification training",true,false
+CNS,Consultancy,"Advisory, professional consulting and assessment services",true,false
+HRM,Human Resources,Recruitment and outsourced HR administration services,true,false
+MKT,Marketing,"Advertising, promotional campaigns and creative marketing services",true,false
+ADM,Administration,"Office stationery, printing and routine office supplies",true,false
+TRV,Travel & Transportation,"Business travel, hotel and transport services",true,false
+REV,Manual Review,"Insufficient or conflicting evidence; mixed categories without approved splitting. A review classification, not an approved expenditure category.",true,true

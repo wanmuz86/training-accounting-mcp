@@ -1,0 +1,43 @@
+{
+  "name": "training-accounting-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Read-only synthetic accounting MCP server for enterprise AI training (BIPO).",
+  "type": "module",
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "test:unit": "vitest run tests/unit",
+    "test:integration": "vitest run tests/integration",
+    "test:mcp": "vitest run tests/mcp",
+    "db:migrate": "tsx scripts/migrate.ts",
+    "db:import": "tsx scripts/import-data.ts",
+    "training:status": "tsx scripts/training-status.ts",
+    "training:insert-dynamic-record": "tsx scripts/insert-dynamic-record.ts",
+    "training:reset": "tsx scripts/reset-training-data.ts --confirm-reset",
+    "dev": "tsx scripts/dev-server.ts",
+    "build": "tsc --noEmit",
+    "smoke:http": "tsx scripts/smoke-http.ts",
+    "verify:local": "bash scripts/verify-local.sh",
+    "diagnose:db": "tsx scripts/diagnose-db.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.20.0",
+    "pg": "^8.13.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.15.0",
+    "@types/node": "^22.9.0",
+    "@types/pg": "^8.11.10",
+    "eslint": "^9.15.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.3",
+    "typescript-eslint": "^8.15.0",
+    "vitest": "^3.0.0"
+  }
+}

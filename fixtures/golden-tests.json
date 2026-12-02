@@ -1,0 +1,6 @@
+{
+  "duplicate": {"supplier_name": "TNB", "invoice_number": "TNB-2026-001", "expected": "DUPLICATE"},
+  "clear": {"supplier_name": "AWS", "invoice_number": "AWS-NEW-999", "expected": "CLEAR"},
+  "cross_supplier": {"note": "INV-1001 exists for Syabas AND Telekom Malaysia; neither makes it a duplicate for AWS", "supplier_name": "AWS", "invoice_number": "INV-1001", "expected": "CLEAR"},
+  "unknown_supplier": {"supplier_name": "Nusantara Digital Solutions", "invoice_number": "NDS-2026-001", "expected": "NOT_CHECKED"}
+}

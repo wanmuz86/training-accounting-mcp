@@ -1,0 +1,18 @@
+supplier_code,supplier_name,aliases,supplier_type,country,status
+SUP-001,TNB,Tenaga Nasional Berhad,Utility,MY,Active
+SUP-002,Claude,Claude AI,Software,US,Active
+SUP-003,AWS,Amazon Web Services,Cloud Provider,US,Active
+SUP-004,Iverson,,Training Provider,MY,Active
+SUP-005,Telekom Malaysia,TM,Telecommunications,MY,Active
+SUP-006,Syabas,,Utility,MY,Active
+SUP-007,Wan Muzaffar,,Individual Consultant,MY,Active
+SUP-008,Google Cloud,Google Cloud Platform,Cloud Provider,US,Active
+SUP-009,Microsoft,Microsoft Corporation,Software,US,Active
+SUP-010,OpenAI,ChatGPT,Software,US,Active
+SUP-011,Office Basics,,Office Supplies,MY,Active
+SUP-012,Talent Bridge,,Recruitment,MY,Active
+SUP-013,Creative Studio,,Marketing Agency,MY,Active
+SUP-014,City Transit,,Transport,MY,Active
+SUP-015,Apex Consulting Sdn Bhd,,Consultancy,MY,Active
+SUP-016,Apex Consulting Services,,Consultancy,MY,Active
+SUP-017,Legacy Stationery Co,,Office Supplies,MY,Inactive
